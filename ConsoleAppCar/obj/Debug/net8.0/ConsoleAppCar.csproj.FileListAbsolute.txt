@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\obj\Debug\net8.0\ConsoleAppCar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\obj\Debug\net8.0\ConsoleAppCar.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\obj\Debug\net8.0\ConsoleAppCar.AssemblyInfo.cs
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\obj\Debug\net8.0\ConsoleAppCar.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\bin\Debug\net8.0\ConsoleAppCar.exe
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\bin\Debug\net8.0\ConsoleAppCar.deps.json
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\bin\Debug\net8.0\ConsoleAppCar.runtimeconfig.json
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\bin\Debug\net8.0\ConsoleAppCar.dll
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\bin\Debug\net8.0\ConsoleAppCar.pdb
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\obj\Debug\net8.0\ConsoleAppCar.dll
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\obj\Debug\net8.0\refint\ConsoleAppCar.dll
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\obj\Debug\net8.0\ConsoleAppCar.pdb
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\obj\Debug\net8.0\ConsoleAppCar.genruntimeconfig.cache
+C:\Users\user\source\repos\ConsoleAppCar\ConsoleAppCar\obj\Debug\net8.0\ref\ConsoleAppCar.dll
